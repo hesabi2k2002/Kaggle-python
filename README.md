@@ -10,3 +10,5 @@ This Python program calculates the average grade for each student and identifies
 Best Student: Sara
 Average: 19.67
 ```
+شهریار حسابی
+خروجی exercise_lists.py
